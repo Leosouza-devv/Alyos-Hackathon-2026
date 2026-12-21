@@ -16,6 +16,8 @@
 
 O Alyos é uma plataforma de educação preventiva que ajuda pessoas a reconhecer golpes de engenharia social, tomar decisões mais seguras e compreender como permissões e o fornecimento desatento de informações podem comprometer a privacidade. A solução oferece seis experiências interativas exclusivamente fictícias, com orientações e feedback no próprio navegador. É dirigida a pessoas com diferentes níveis de familiaridade digital e pode ser adotada em atividades educativas.
 
+**Edição pública e protótipo original.** O site é uma prévia educativa deliberadamente limitada dos riscos e das capacidades estudados no laboratório experimental privado. O protótipo original não é disponibilizado ao público; as experiências publicadas ilustram os riscos sem reproduzir mecanismos operacionais de coleta. A edição educativa é a solução final apresentada ao Hackathon.
+
 ### Contexto e relação com Segurança Pública
 
 A transformação de serviços bancários, comunicações pessoais, compras e serviços públicos em experiências digitais amplia a necessidade de saber avaliar mensagens, sites e solicitações de acesso a dados. Uma interface familiar ou um pedido feito em nome de alguém conhecido não são, por si sós, garantias de legitimidade.
@@ -56,11 +58,11 @@ A aplicação é acessível diretamente no navegador, sem cadastro ou instalaç�
 
 ## Versão entregue
 
-**Identificação inequívoca da versão:** `ALYOS-HC2026-20261221-R1` — edição educativa do Hackathon de Natal 2026, revisão validada em 21/12/2026.  
-**Versão definitiva:** [`alyos-hc2026-r1`](https://github.com/Leosouza-devv/Alyos-Hackathon-2026/tree/alyos-hc2026-r1) · [commit de referência do código e materiais](https://github.com/Leosouza-devv/Alyos-Hackathon-2026/commit/4829d332d53bebcd07b1fbd9619dd1164f29aab4) · [manifesto dos sete arquivos](docs/versao-entregue.md).  
+**Identificação inequívoca da versão:** `ALYOS-HC2026-20261221-R2` — edição educativa do Hackathon de Natal 2026, revisão validada em 21/12/2026.  
+**Versão definitiva:** [`alyos-hc2026-r2`](https://github.com/Leosouza-devv/Alyos-Hackathon-2026/tree/alyos-hc2026-r2) · [commit de referência do HTML corrigido](https://github.com/Leosouza-devv/Alyos-Hackathon-2026/commit/ad1b69b6f4cdc4d133929a038014d254f3c0d5da) · [manifesto dos sete arquivos](docs/versao-entregue.md).  
 **Endereço da aplicação:** <https://alyos.com.br/>.
 
-A distribuição corresponde às seis experiências da edição educativa, com fontes JavaScript legíveis, recompilação verificada, correção da referência CSS obsoleta, controle de cache do bundle das interações e redirecionamento HTTP para HTTPS. O catálogo e a lógica das experiências permanecem inalterados. A identificação acima e o manifesto vinculam a entrega ao conjunto técnico de publicação; a tag identifica o commit definitivo da entrega, cujo permalink completo também constará no e-mail de submissão. A versão entregue ficará acessível à organização de 21 a 25/12/2026, inclusive, e será preservada sem alterações após o primeiro envio.
+A distribuição corresponde às seis experiências da edição educativa, com fontes JavaScript legíveis, recompilação verificada, correção da referência CSS obsoleta, controle de cache do bundle das interações e redirecionamento HTTP para HTTPS. Na revisão R2, o rodapé passou a abrir este README público diretamente em nova aba e a explicar a natureza limitada da demonstração em relação ao protótipo privado. O catálogo e a lógica das experiências permanecem inalterados. A identificação acima e o manifesto vinculam a entrega ao conjunto técnico de publicação; a tag identifica o commit definitivo da entrega, cujo permalink completo também constará no e-mail de submissão. A versão entregue ficará acessível à organização de 21 a 25/12/2026, inclusive, e será preservada sem alterações após o primeiro envio.
 
 ## Funcionalidades e resultados
 
@@ -212,6 +214,8 @@ O domínio `.invalid` é reservado para endereços deliberadamente inválidos. O
 | HostGator | Diretório público inspecionado com HTML, duas saídas JavaScript, três CSS, `.htaccess` e o diretório de validação de certificado; backup fora da raiz pública. Não foram observados arquivos experimentais na estrutura inspecionada. |
 | Políticas de navegador | O arquivo `.htaccess` contém restrições explícitas a câmera, microfone, geolocalização, conexões e formulários; a configuração foi conferida, não uma auditoria independente de todos os cabeçalhos e tráfego. |
 | Pitch | Drive configurado para qualquer pessoa com o link; reprodução iniciada no navegador. O MP4 preparado tem H.264/AAC e duração de 90,000 s. |
+
+**Conferência complementar (R2):** o novo texto do rodapé foi conferido em produção e o clique em “Ver documentação do projeto” abriu com sucesso o README do repositório público. A alteração restringe-se ao HTML do rodapé e aos documentos de entrega; a lógica das seis experiências permanece a mesma.
 
 Esses resultados descrevem a versão técnica conferida em 21/12 e não representam certificação de segurança, validação sistemática em toda combinação de dispositivo e navegador, nem avaliação de eficácia pedagógica.
 
