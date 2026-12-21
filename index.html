@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alyos | Simulador de golpes digitais</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; object-src 'none'; media-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+    <link rel="stylesheet" href="./style/public/publico.css">
+    <meta
+      name="description"
+      content="Treine como reconhecer golpes no celular em conversas fictícias e descubra quais dados você pode compartilhar ao usar um QR Code."
+    />
+    <link rel="stylesheet" href="./style/public/output.css" />
+    <link rel="stylesheet" href="./style/public/cidade-recursos.css" />
+    <script defer src="./scripts/output/public/hostgator.js?v=00b0928"></script>
+    <script defer src="./scripts/output/public/cidade.js"></script>
+  </head>
+  <body id="top">
+    <a class="pular" href="#inicio">Pular para o conteúdo</a>
+    <header class="header_index">
+      <div class="limite nav">
+        <a class="logo" href="#top" aria-label="Alyos Início">Aly<span>os</span></a>
+        <nav class="links" aria-label="Principal">
+          <a href="#top" data-s="top">Início</a>
+          <a href="#projeto" data-s="projeto">Como o golpe funciona</a>
+          <a href="#cenarios" data-s="cenarios">Simulações</a>
+          <a href="#ajuda" data-s="ajuda">Ajuda</a>
+        </nav>
+        <a class="socorro" href="#ajuda"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3.5 5v6c0 5 3.7 8.8 8.5 11 4.8-2.2 8.5-6 8.5-11V5Z M8 12l2.8 2.8 5.4-5.6"/></svg>Já caí em um golpe</a>
+      </div>
+    </header>
+    <main id="inicio" tabindex="-1">
+      <section class="abertura" aria-labelledby="titulo-inicio">
+        <div class="limite chamada">
+          <div>
+            <div class="rotulo">Simulador de golpes digitais</div>
+            <h1 id="titulo-inicio">Você reconheceria <em>um golpe?</em></h1>
+            <p>O <strong>Alyos</strong> ajuda você a identificar golpes no celular. Escolha uma mensagem, decida como responder e veja as pistas que poderiam passar despercebidas.</p>
+            <div class="convites">
+              <a class="comecar" href="#cenarios">Escolher uma simulação <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+              <a href="#projeto">Ver um exemplo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+            </div>
+          </div>
+          <div class="isca-visual">
+            <svg class="hero-art" viewBox="0 0 480 402" aria-hidden="true">
+            <defs>
+              <linearGradient id="balao" x2=".8" y2="1">
+                <stop stop-color="#ffe388"/><stop offset="1" stop-color="#ffae46"/>
+              </linearGradient>
+              <linearGradient id="metal" x2="1" y2=".3">
+                <stop stop-color="#95b6d4"/><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="#d8eaff"/>
+              </linearGradient>
+              <pattern
+                id="dots"
+                width="14"
+                height="14"
+                patternUnits="userSpaceOnUse"
+              >
+                <circle cx="3" cy="3" r="1.3" fill="#51637a" />
+              </pattern>
+            </defs>
+            <circle cx="241" cy="204" r="190" fill="url(#dots)" />
+            <circle
+              cx="240"
+              cy="204"
+              r="158"
+              fill="none"
+              stroke="#627992"
+              stroke-dasharray="5 8"
+            />
+            <g
+              transform="rotate(-10 230 220)"
+              stroke="#101216"
+              stroke-width="5"
+              stroke-linejoin="round"
+            >
+              <path
+                fill="#bd6023"
+                transform="translate(0 11)"
+                d="M102 129h252q28 0 28 28v117q0 28-28 28H183l-64 40 8-40h-25q-28 0-28-28V157q0-28 28-28Z"
+              />
+              <path
+                fill="url(#balao)"
+                d="M102 129h252q28 0 28 28v117q0 28-28 28H183l-64 40 8-40h-25q-28 0-28-28V157q0-28 28-28Z"
+              />
+              <path
+                d="M113 191h135m-135 26h90m-90 26h157"
+                stroke-width="11"
+                stroke-linecap="round"
+              />
+              <circle cx="335" cy="168" r="13" fill="#111316" />
+            </g>
+            <g
+              fill="none"
+              stroke="url(#metal)"
+              stroke-width="9"
+              stroke-linecap="round"
+            >
+              <path stroke="#d8eaff" d="M282 0v44" />
+              <circle cx="282" cy="58" r="12" />
+              <path d="M282 72v52a22 22 0 0 0 44 0v-12l-11 12" />
+            </g>
+            <path
+              fill="white"
+              stroke="#101216"
+              stroke-width="5"
+              stroke-linejoin="round"
+              d="M298 229l102 57-46 9 26 44-25 14-25-45-30 35Z"
+            />
+            <path
+              fill="url(#balao)"
+              d="m91 62 7 21 21 7-21 7-7 21-7-21-21-7 21-7Zm328 116 4 14 14 4-14 4-4 14-4-14-14-4 14-4Z"
+            />
+          </svg>
+          </div>
+        </div>
+      </section>
+      <section id="projeto" class="leitura" aria-labelledby="titulo-projeto">
+        <div class="limite">
+          <div class="diagnostico">
+            <div class="contexto">
+              <div class="rotulo">Como o golpe funciona</div>
+              <h2 id="titulo-projeto">A mensagem parece ser de alguém que você conhece.</h2>
+              <p>Quem aplica o golpe pode usar a foto de um familiar e inventar uma emergência. Você quer ajudar e acaba com menos tempo para conferir o pedido.</p>
+              <p>Usar sua confiança ou seu medo para influenciar uma decisão é uma forma de <strong>engenharia social</strong>.</p>
+            </div>
+            <div class="exemplo" role="group" aria-label="Conversa simulada">
+              <div class="remetente">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM4 21v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/></svg>
+                <strong>Bia <small>(número desconhecido)</small></strong>
+              </div>
+              <div class="mensagens">
+                <p>Oi, mãe! <mark>Troquei de número.</mark> <time>09:41</time></p>
+                <p>Meu celular quebrou. <mark>Não consigo atender.</mark> <time>09:41</time></p>
+                <p>Consegue fazer um Pix pra mim <mark>agora?</mark> <time>09:42</time></p>
+              </div>
+              <details>
+                <summary>Por que desconfiar dessa conversa?</summary>
+                <p>O número mudou, a pessoa evita uma ligação e pede dinheiro com urgência. Essas pistas juntas são um bom motivo para conferir a história antes de transferir.</p>
+              </details>
+            </div>
+          </div>
+          <div class="pratica">
+            <div class="rotulo">Como se proteger</div>
+            <h2>Antes de responder, faça uma pausa.</h2>
+            <ol>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9v6m4-6v6M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0"/></svg><h3>Resista à pressa</h3><p>Se a pessoa exigir uma resposta imediata, pare. Não envie dinheiro nem compartilhe códigos enquanto estiver em dúvida.</p></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16v3a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2h3l2 5-3 2a14 14 0 0 0 7 7l2-3z"/></svg><h3>Confirme por outro canal</h3><p>Ligue para o número que você já tinha salvo. Se ninguém atender, fale com outro familiar antes de agir.</p></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3.5 5v6c0 5 3.7 8.8 8.5 11 4.8-2.2 8.5-6 8.5-11V5Z M8 12l2.8 2.8 5.4-5.6"/></svg><h3>Confira o destinatário</h3><p>Mesmo depois de confirmar o pedido, leia o nome de quem vai receber o Pix e o valor no aplicativo do banco.</p></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section class="orientacao" aria-labelledby="titulo-treino">
+        <div class="limite">
+          <div class="rotulo">Simulações interativas</div>
+          <h2 id="titulo-treino">Agora é com <em>você.</em></h2>
+          <p>Em <strong>Pix divergente</strong>, <strong>Código por SMS</strong> e <strong>Comprovante falso</strong>, investigue mensagens fictícias e veja as consequências das suas decisões. No <strong>Cupom de Natal</strong>, explore um exemplo fictício de dados que uma oferta pode solicitar.</p>
+          <details class="aviso-real">
+            <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>Que dados o QR pode mostrar?</summary>
+            <div>
+              <p><strong>Rede e aparelho.</strong> Em uma situação real, uma solicitação poderia expor informações do dispositivo e da rede. Este exemplo não consulta esses dados.</p>
+              <p><strong>Localização.</strong> Um site pode pedir acesso à posição. A demonstração pública não solicita nem compartilha sua localização.</p>
+              <p><strong>Nenhum compartilhamento.</strong> Todas as demonstrações públicas são locais e utilizam exemplos fictícios.</p>
+            </div>
+          </details>
+          <a class="descer" href="#cenarios" aria-label="Ir para os simuladores"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 6 7 7 7-7m-14 7 7 7 7-7"/></svg></a>
+        </div>
+      </section>
+      <section id="cenarios" aria-labelledby="titulo-cenarios" tabindex="-1">
+        <div class="haze"></div>
+        <div class="aside">
+          <div class="tag">Escolha um cenário</div>
+          <h2 id="titulo-cenarios">
+            O que você
+            <em>faria?</em>
+          </h2>
+          <p>Escolha uma simulação disponível e veja o que acontece depois da sua decisão.</p>
+          <div class="hint">
+            <svg viewBox="0 0 24 24" stroke-width="1.6"><path d="M4 3l16 10-7 1-3 7z" /></svg>
+            Passe o cursor sobre os cartões
+          </div>
+        </div>
+        <div class="layer">
+          <button
+            type="button"
+            class="cartao-cena"
+            id="abrir-qr"
+            aria-controls="qr"
+            aria-haspopup="dialog"
+          >
+            <span class="ico" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14v3h3v4m4-7v7m-7 0h.1" />
+              </svg>
+            </span>
+            <span>
+              <strong>Cupom de Natal</strong>
+              <small>Exemplo com dados fictícios</small>
+            </span>
+            <i aria-hidden="true">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M4 16 16 4M5 4h11v11" />
+              </svg>
+            </i>
+          </button>
+          <button type="button" class="cartao-cena" id="abrir-autenticacao" aria-haspopup="dialog" aria-controls="autenticacao-link">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>
+              </svg>
+            </span>
+            <span>
+              <strong>Autenticação</strong>
+              <small>Teste local fictício</small>
+            </span>
+            <i aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M4 16 16 4M5 4h11v11"/>
+              </svg>
+            </i>
+          </button>
+          <button
+            type="button"
+            class="cartao-cena"
+            data-case="pix"
+            aria-controls="experiencia"
+            aria-haspopup="dialog"
+          >
+            <span class="ico" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 8h17l-4-4m4 12H3l4 4" />
+              </svg>
+            </span>
+            <span>
+              <strong>Pix divergente</strong>
+              <small>Confira o destino</small>
+            </span>
+            <i aria-hidden="true">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M4 16 16 4M5 4h11v11" />
+              </svg>
+            </i>
+          </button>
+          <button
+            type="button"
+            class="cartao-cena"
+            data-case="sms"
+            aria-controls="experiencia"
+            aria-haspopup="dialog"
+          >
+            <span class="ico" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 10h14v12H5zM8 10V7a4 4 0 0 1 8 0v3M12 15v2" />
+              </svg>
+            </span>
+            <span>
+              <strong>Código por SMS</strong>
+              <small>Alerta de acesso</small>
+            </span>
+            <i aria-hidden="true">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M4 16 16 4M5 4h11v11" />
+              </svg>
+            </i>
+          </button>
+          <button type="button" class="cartao-cena" id="testar-webcam" aria-haspopup="dialog" aria-controls="webcam">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="14" height="14" rx="3"/><path d="M16 10l6-4v12l-6-4z"/>
+              </svg>
+            </span>
+            <span>
+              <strong>Captura de imagem</strong>
+              <small>Permissão simulada</small>
+            </span>
+            <i aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M4 16 16 4M5 4h11v11"/>
+              </svg>
+            </i>
+          </button>
+          <button type="button" class="cartao-cena" id="comprovante" data-case="comprovante"
+            aria-controls="experiencia" aria-haspopup="dialog">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21zM9 7h6M9 11h6M9 15h3"/>
+              </svg>
+            </span>
+            <span><strong>Comprovante falso</strong><small>Venda de celular</small></span>
+            <i aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M4 16 16 4M5 4h11v11"/>
+              </svg>
+            </i>
+          </button>
+        </div>
+        <noscript>Ative o JavaScript para experimentar as simulações.</noscript>
+      </section>
+      <section class="guia" id="ajuda" aria-labelledby="titulo-ajuda">
+        <div>
+          <div class="rotulo">Ajuda prática</div>
+          <h2 id="titulo-ajuda">Acha que caiu em um golpe?</h2>
+          <p>Escolha o que aconteceu para ver os próximos passos. Se houver mais de uma situação, confira todas as orientações que se aplicam a você.</p>
+          <button type="button" class="guia-link" data-go="sources">Consultar fontes e referências</button>
+        </div>
+        <div class="guia-perguntas">
+          <details open>
+            <summary>Abri um link suspeito. E agora?</summary>
+            <p>Feche a página e evite baixar arquivos ou conceder permissões. Abrir o link, por si só, não significa que alguém recebeu sua senha. Se você digitou dados ou instalou algo, continue pelos itens abaixo.</p>
+          </details>
+          <details>
+            <summary>Informei uma senha ou um código.</summary>
+            <p>Em um dispositivo de confiança, entre pelo aplicativo oficial. Troque a senha, encerre sessões desconhecidas e ative a verificação em duas etapas. Se repetiu a senha em outros serviços, altere-a neles também. Se perdeu o acesso, use a recuperação oficial da conta.</p>
+          </details>
+          <details>
+            <summary>Fiz um Pix para um golpista.</summary>
+            <p>Avise seu banco imediatamente e conteste a transação pelo aplicativo oficial. Guarde o comprovante e a conversa. O banco pode avaliar a devolução pelo Mecanismo Especial de Devolução (MED), mas a recuperação do dinheiro não é garantida.</p>
+            <p><a href="https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime" target="_blank" rel="noreferrer">Ver orientação do Banco Central</a></p>
+          </details>
+          <details>
+            <summary>Instalei um aplicativo a pedido de alguém.</summary>
+            <p>Desconecte o aparelho da internet. Use outro dispositivo de confiança para avisar seu banco e proteger suas contas. Procure assistência técnica de confiança antes de voltar a usar o aparelho para operações financeiras.</p>
+          </details>
+          <details>
+            <summary>Como ajudo alguém sem constranger?</summary>
+            <p>Comece com “vamos conferir juntos?”. Pergunte o que a pessoa fez, ajude a encontrar o canal oficial e preserve as mensagens. Evite pedir que ela repasse senhas ou códigos, mesmo para você.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="contato">
+      <div class="limite">
+        <div class="rodape">
+          <div>
+            <a class="logo" href="#top" aria-label="Alyos Início">Aly<span>os</span></a>
+            <p>Educação para a segurança digital</p>
+          </div>
+          <section aria-labelledby="titulo-docs">
+            <h2 id="titulo-docs">Documentação do projeto</h2>
+            <p>Conheça os simuladores de golpes digitais, entenda o projeto e confira como os dados são usados.</p>
+            <p>As conversas e os exemplos são fictícios. Esta versão pública não transmite dados de autenticação, informações do dispositivo, localização, câmera ou microfone.</p>
+            <a class="readme" href="#ajuda">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>
+              Ver orientações e referências <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg>
+            </a>
+          </section>
+        </div>
+        <div class="atalhos">
+          <button type="button" data-go="sources">Fontes e referências</button>
+          <button type="button" id="movimento" aria-pressed="false" hidden>Animações do menu</button>
+          <a href="#top">Voltar ao início ↑</a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="autenticacao-link" class="publico-dialogo" aria-labelledby="auth-publico-titulo">
+  <form method="dialog" class="publico-barra"><button class="dialogo-fechar" type="submit">Fechar ×</button></form>
+  <span class="publico-tag">Simulação local · dados fictícios</span>
+  <h2 id="auth-publico-titulo">Autenticação</h2>
+  <p>Uma tela de acesso pode tentar induzir uma pessoa a fornecer informações. Explore somente com um identificador de demonstração e um código fictício.</p>
+  <div class="publico-campos">
+    <label for="publico-auth-email">E-mail fictício</label>
+    <input type="email" id="publico-auth-email" required placeholder="teste@example.invalid" pattern="[A-Za-z0-9._\-]{1,48}@example[.]invalid" maxlength="64" autocomplete="off" spellcheck="false">
+    <label for="publico-auth-codigo">Código fictício</label>
+    <input type="text" id="publico-auth-codigo" required placeholder="DEMO-1234" pattern="DEMO-[0-9]{4}" maxlength="9" autocomplete="off" spellcheck="false">
+    <button type="button" class="publico-acao" id="publico-auth-confirmar">Simular preenchimento</button>
+  </div>
+  <p id="publico-auth-status" role="status" hidden></p>
+  <p class="publico-nota">Nenhum login é realizado e os valores não são enviados a um servidor, armazenados ou exibidos para outra pessoa. Nunca utilize CPF, senhas ou códigos reais em simulações.</p>
+</dialog>
+
+    <dialog id="webcam" class="publico-dialogo" aria-labelledby="webcam-titulo-publico">
+  <form method="dialog" class="publico-barra"><button class="dialogo-fechar" type="submit">Fechar ×</button></form>
+  <span class="publico-tag">Permissão simulada</span>
+  <h2 id="webcam-titulo-publico">Captura de imagem</h2>
+  <p>Imagine que uma página desconhecida pede acesso à câmera e ao microfone. Qual seria sua decisão?</p>
+  <div class="publico-acoes"><button id="publico-camera-permitir" class="publico-acao" type="button">Permitir (simulado)</button><button id="publico-camera-recusar" class="publico-secundario" type="button">Recusar</button></div>
+  <section id="publico-camera-resultado" hidden aria-live="polite"><div class="publico-camera" aria-hidden="true"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="M16 10l6-4v12l-6-4z"/></svg><span>Exemplo ilustrativo</span></div><p id="publico-camera-texto"></p></section>
+  <p class="publico-nota">Esta demonstração não abre a câmera, não grava áudio e não solicita permissões reais.</p>
+</dialog>
+
+    <dialog id="experiencia" aria-labelledby="headline" aria-describedby="lead">
+      <div class="qr-barra">
+        <div class="section micro" id="label"></div>
+        <button type="button" class="qr-linha dialogo-fechar" data-go="menu">Fechar ×</button>
+      </div>
+      <div class="simulation">
+        <div class="intro">
+          <h2 id="headline" tabindex="-1" autofocus></h2>
+          <p id="lead"></p>
+          <div class="progress" aria-label="Etapas">
+            <div>Decisão</div>
+            <div>Resultado</div>
+            <div>Raio-X</div>
+            <div>Ajuda</div>
+          </div>
+          <div class="privacy">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6ZM8 12l3 3 5-6" />
+            </svg>
+            <span>
+              História fictícia. Nenhuma operação real.
+              <br />
+              Suas escolhas ficam nesta página.
+            </span>
+          </div>
+        </div>
+        <section class="stage" aria-label="Telefone simulado">
+          <div class="phone">
+            <div class="screen">
+              <div class="status" aria-hidden="true">
+                09:41
+                <span></span>
+                <svg viewBox="0 0 63 15">
+                  <path d="M1 13V9h3v4zm5 0V6h3v7zm5 0V3h3v10zm5 0V1h3v12z" />
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    d="M24 5q8-7 16 0M27 8q5-4 10 0M30 11q2-2 4 0"
+                  />
+                  <rect x="45" y="3" width="16" height="9" rx="2" />
+                  <path d="M62 6h1v3h-1z" />
+                </svg>
+              </div>
+              <div id="scene"></div>
+              <div class="home"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </dialog>
+    <dialog id="qr" class="publico-dialogo" aria-labelledby="qr-titulo-publico">
+  <form method="dialog" class="publico-barra"><button class="dialogo-fechar" type="submit">Fechar ×</button></form>
+  <span class="publico-tag">Demonstração · dados fictícios</span>
+  <h2 id="qr-titulo-publico">Cupom de Natal</h2>
+  <p>Uma oferta promete um desconto e pede informações sobre seu aparelho. Confira o que poderia ser solicitado antes de decidir.</p>
+  <button class="publico-acao" id="publico-qr-ver" type="button">Ver exemplo de informações</button>
+  <section id="publico-qr-exemplo" hidden aria-live="polite">
+    <dl class="publico-dados"><dt>Dispositivo</dt><dd>Celular demonstrativo</dd><dt>Rede</dt><dd>192.0.2.10 (endereço reservado para exemplos)</dd><dt>Localização</dt><dd>Cidade de exemplo · estimativa fictícia</dd></dl>
+    <p><strong>Aprendizado:</strong> compartilhar uma localização precisa ou informações de rede pode expor mais do que o necessário para resgatar uma oferta. Confirme a finalidade e o canal oficial.</p>
+  </section>
+  <p class="publico-nota">Nenhuma informação do seu aparelho, rede ou localização é consultada nesta simulação.</p>
+</dialog>
+
+    <dialog id="info" aria-labelledby="titulo-fontes">
+      <form method="dialog" class="qr-barra">
+        <div class="section micro"><b>Alyos</b> BIBLIOTECA</div>
+        <button type="submit" class="qr-linha dialogo-fechar">Fechar ×</button>
+      </form>
+      <div class="simulation">
+        <div class="intro">
+          <h2 id="titulo-fontes">Fontes e <em>referências</em></h2>
+          <p>Consulte os guias de prevenção a golpes e a documentação técnica do navegador. Cada link abre em uma nova aba.</p>
+        </div>
+        <div class="stage">
+          <div class="phone">
+            <div class="screen">
+              <h3>Prevenção e resposta a golpes</h3>
+              <a class="action" href="https://cartilha.cert.br/fasciculos/golpes-evite-fraudes/fasciculo-golpes-evite-fraudes-alta.pdf" target="_blank" rel="noreferrer"><span><small>CERT.br · PDF</small>Golpes: evite fraudes</span></a>
+              <a class="action" href="https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime" target="_blank" rel="noreferrer"><span><small>Banco Central</small>Como agir em caso de golpe</span></a>
+              <a class="action" href="https://cartilha.cert.br/" target="_blank" rel="noreferrer"><span><small>CERT.br</small>Cartilha de segurança</span></a>
+              <a class="action" href="https://www.policiacivil.pr.gov.br/drcc/falsoPagamento" target="_blank" rel="noreferrer"><span><small>Polícia Civil do Paraná</small>Falso pagamento</span></a>
+              <a class="action" href="https://www.caixa.gov.br/Downloads/seguranca/Cartilha-seguranca.pdf#page=52" target="_blank" rel="noreferrer"><span><small>CAIXA · PDF</small>Golpe do código por SMS</span></a>
+              <h3>Navegador e localização</h3>
+              <a class="action" href="https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Reference/Headers/User-Agent" target="_blank" rel="noreferrer"><span><small>MDN Web Docs</small>Identificação do navegador</span></a>
+              <a class="action" href="https://developer.mozilla.org/pt-BR/docs/Web/API/Geolocation_API" target="_blank" rel="noreferrer"><span><small>MDN Web Docs</small>Permissão de localização</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

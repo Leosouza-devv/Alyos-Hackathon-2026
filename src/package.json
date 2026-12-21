@@ -1,0 +1,13 @@
+{
+  "name": "alyos-educativo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Somente fontes JavaScript da edição pública educativa.",
+  "scripts": {
+    "build": "esbuild scripts/input/public/hostgator.js features/cidade-3d/client/cidade.js --bundle --minify --outdir=dist --entry-names=[name]",
+    "test": "node tests/fluxos.cjs ../scripts/output/public/hostgator.js dist/hostgator.js"
+  },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "0.24.2" }
+}

@@ -1,0 +1,16 @@
+.publico-dialogo{width:min(580px,calc(100% - 28px));max-height:90vh;padding:24px;border:1px solid #365477;border-radius:18px;background:#0f2038;color:#f5f8ff;font:16px/1.5 Arial,sans-serif}
+.publico-dialogo::backdrop{background:#020917bf}
+.publico-barra{display:flex;justify-content:flex-end;margin:0 0 10px}
+.publico-tag{font-size:12px;font-weight:bold;color:#88ddff;letter-spacing:.07em;text-transform:uppercase}
+.publico-dialogo h2{font-size:29px;margin:12px 0}
+.publico-dialogo p{margin:12px 0;line-height:1.55;color:#c2d2e8}
+.publico-acoes{display:flex;flex-wrap:wrap;gap:10px;margin:15px 0}
+.publico-acao,.publico-secundario{font:inherit;font-weight:700;border-radius:10px;padding:12px 16px;border:1px solid #88ddff;cursor:pointer;background:#88ddff;color:#081426}
+.publico-secundario{color:#e5f2ff;background:#203e60}
+.publico-dados{display:grid;grid-template-columns:105px 1fr;gap:8px 12px;padding:14px;background:#162e4c;border-radius:10px}
+.publico-dados dt{font-weight:bold}.publico-dados dd{margin:0;overflow-wrap:anywhere}
+.publico-campos{display:grid;gap:8px;margin:16px 0}
+.publico-campos input{width:100%;padding:12px;border:1px solid #365477;border-radius:10px;background:#081426;color:#f5f8ff;font:inherit}
+.publico-nota{font-size:13px;color:#abc1dc!important;border-top:1px solid #365477;padding-top:12px}
+.publico-camera{display:grid;place-items:center;gap:10px;padding:35px 12px;margin:14px 0;background:#162e4c;border:1px dashed #53789a;border-radius:10px;color:#88ddff}
+.publico-dialogo [hidden]{display:none!important}

@@ -1,0 +1,10 @@
+import { initNavegacao } from "../../../features/navegacao/client/navegacao.js";
+import { iniciarSimulador } from "../../../features/conversas/client/simulador.js";
+import { iniciarCupomPublico } from "../../../features/cupom-natal/client/publico.js";
+import { iniciarCameraPublica } from "../../../features/webcam/client/publico.js";
+import { iniciarAutenticacaoPublica } from "../../../features/autenticacao/client/publico.js";
+initNavegacao();
+iniciarSimulador();
+iniciarCupomPublico();
+iniciarCameraPublica();
+iniciarAutenticacaoPublica();

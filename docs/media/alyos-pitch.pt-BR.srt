@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:04,800
+O Alyos nasceu com o propósito de tornar a segurança digital mais acessível.
+
+2
+00:00:05,200 --> 00:00:09,800
+Uma plataforma que ajuda as pessoas a compreender como podem ser vítimas de golpes virtuais
+
+3
+00:00:09,800 --> 00:00:14,800
+e como suas informações pessoais podem ser expostas a terceiros, muitas vezes sem perceber.
+
+4
+00:00:15,200 --> 00:00:21,800
+Para isso, desenvolvemos um laboratório de segurança digital com simulações inspiradas em situações reais de fraude.
+
+5
+00:00:22,200 --> 00:00:28,800
+Nele, o usuário pode vivenciar diferentes cenários, tomar decisões, identificar estratégias de engenharia social e compreender suas possíveis consequências.
+
+6
+00:00:29,200 --> 00:00:33,800
+Para demonstrar esses riscos na prática, desenvolvemos três simulações interativas de exposição de dados.
+
+7
+00:00:34,200 --> 00:00:42,800
+Imagine receber um cupom promocional, clicar em um botão e, ao conceder uma permissão, acabar expondo sua localização e informações do seu dispositivo.
+
+8
+00:00:43,200 --> 00:00:50,800
+Ou autorizar o acesso à câmera sem compreender sua finalidade, expondo sua imagem a terceiros e possibilitando o uso indevido de suas características faciais.
+
+9
+00:00:51,200 --> 00:00:56,500
+Imagine, ainda, fornecer informações pessoais em uma página que aparenta pertencer ao governo,
+
+10
+00:00:56,500 --> 00:01:01,800
+para somente depois descobrir que ela não era oficial e que seus dados poderiam estar comprometidos.
+
+11
+00:01:02,200 --> 00:01:08,800
+Essas experiências demonstram como ações aparentemente inofensivas do cotidiano digital podem colocar nossa privacidade e segurança em risco.
+
+12
+00:01:09,200 --> 00:01:15,000
+Por responsabilidade ética e segurança, optamos por manter os módulos experimentais em um ambiente privado,
+
+13
+00:01:15,000 --> 00:01:20,800
+disponibilizando publicamente uma versão exclusivamente educativa, capaz de transmitir o mesmo conhecimento sem expor dados reais dos visitantes.
+
+14
+00:01:21,200 --> 00:01:25,400
+Na era digital, proteger suas informações começa por entender como elas podem ser comprometidas.
+
+15
+00:01:25,400 --> 00:01:29,700
+Alyos. Conhecer o risco é o primeiro passo para não se tornar uma vítima.
+
