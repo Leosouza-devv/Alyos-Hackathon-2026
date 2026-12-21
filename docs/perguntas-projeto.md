@@ -7,7 +7,7 @@
 **Participante:** Leonardo S. Souza  
 **Área de atuação:** Full Stack  
 **Formato da entrega:** aplicação web de educação preventiva em segurança digital.  
-**Identificação da revisão:** `ALYOS-HC2026-20261221-R1` · [manifesto da versão](versao-entregue.md).
+**Identificação da revisão:** `ALYOS-HC2026-20261221-R2` · [manifesto da versão](versao-entregue.md).
 
 Este documento responde às quatro perguntas obrigatórias da organização e complementa a documentação técnica do projeto. As funcionalidades disponíveis, as observações dos testes experimentais e os objetivos de evolução são identificados separadamente.
 
@@ -22,6 +22,8 @@ A digitalização de atividades cotidianas, como pagamentos, compras, comunicaç
 Também me interessou investigar a diferença entre uma ação que o usuário considera inofensiva e as consequências que ela pode ter para sua privacidade. Uma pessoa pode fornecer informações em uma página cuja origem não verificou ou conceder uma permissão sem compreender sua finalidade. As funcionalidades de localização e mídia dos navegadores são recursos legítimos sujeitos a mecanismos de autorização; por isso, entender o significado de uma permissão é parte da segurança digital ([B3](#b3--geolocation-api) e [B4](#b4--mediadevicesgetusermedia)).
 
 A partir dessa reflexão, desenvolvi o **Alyos** com a intenção de tornar esses conceitos compreensíveis para quem não possui formação em tecnologia. Em vez de apresentar somente recomendações, a plataforma permite experimentar situações fictícias, fazer escolhas, observar os resultados e descobrir as pistas que orientam uma decisão mais segura.
+
+A edição pública é uma prévia educativa deliberadamente limitada dos riscos e das capacidades estudados no protótipo original, mantido em ambiente privado. É a solução final submetida ao Hackathon, e não uma ferramenta operacional de captura.
 
 Durante o desenvolvimento, foram realizados experimentos privados para compreender riscos de exposição de informações associados à localização, à imagem, ao áudio e aos valores inseridos em interfaces. A parte experimental e a versão pública possuem finalidades distintas. A publicação foi limitada a simulações educativas processadas no navegador, sem funcionalidades de captura real. As observações históricas e suas limitações são apresentadas na [seção do laboratório experimental](../README.md#laboratório-experimental--versão-privada), sem reproduzir procedimentos operacionais ou expor os dados originais.
 
