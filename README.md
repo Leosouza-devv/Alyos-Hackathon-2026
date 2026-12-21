@@ -57,10 +57,10 @@ A aplicação é acessível diretamente no navegador, sem cadastro ou instalaç�
 ## Versão entregue
 
 **Identificação inequívoca da versão:** `ALYOS-HC2026-20261221-R1` — edição educativa do Hackathon de Natal 2026, revisão validada em 21/12/2026.  
-**Versão técnica:** [Manifesto dos sete arquivos e identificação do código](docs/versao-entregue.md).  
+**Versão definitiva:** [`alyos-hc2026-r1`](https://github.com/Leosouza-devv/Alyos-Hackathon-2026/tree/alyos-hc2026-r1) · [commit de referência do código e materiais](https://github.com/Leosouza-devv/Alyos-Hackathon-2026/commit/4829d332d53bebcd07b1fbd9619dd1164f29aab4) · [manifesto dos sete arquivos](docs/versao-entregue.md).  
 **Endereço da aplicação:** <https://alyos.com.br/>.
 
-A distribuição corresponde às seis experiências da edição educativa, com fontes JavaScript legíveis, recompilação verificada, correção da referência CSS obsoleta, controle de cache do bundle das interações e redirecionamento HTTP para HTTPS. O catálogo e a lógica das experiências permanecem inalterados. A identificação acima e o manifesto vinculam a entrega ao conjunto técnico de publicação; o e-mail indicará o commit permanente completo do repositório de entrega. A versão entregue ficará acessível à organização de 21 a 25/12/2026, inclusive, e será preservada sem alterações após o primeiro envio.
+A distribuição corresponde às seis experiências da edição educativa, com fontes JavaScript legíveis, recompilação verificada, correção da referência CSS obsoleta, controle de cache do bundle das interações e redirecionamento HTTP para HTTPS. O catálogo e a lógica das experiências permanecem inalterados. A identificação acima e o manifesto vinculam a entrega ao conjunto técnico de publicação; a tag identifica o commit definitivo da entrega, cujo permalink completo também constará no e-mail de submissão. A versão entregue ficará acessível à organização de 21 a 25/12/2026, inclusive, e será preservada sem alterações após o primeiro envio.
 
 ## Funcionalidades e resultados
 
